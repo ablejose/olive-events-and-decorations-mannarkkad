@@ -1,0 +1,23 @@
+{
+  "slug": "olive-events-and-decorations-mannarkkad",
+  "name": "Olive Events and Decorations",
+  "shortName": "Olive",
+  "descriptor": "Event Management",
+  "address": "Mannarkkad, Palakkad, Kerala",
+  "city": "Mannarkkad",
+  "district": "Palakkad",
+  "region": "Kerala",
+  "postalCode": "",
+  "mapsLink": "https://www.google.com/maps/search/Olive%20Events%20and%20Decorations%20Mannarkkad",
+  "phone": "+91 81139 22425",
+  "whatsapp": "918113922425",
+  "rating": 0,
+  "reviewCount": 0,
+  "reviews": [],
+  "gallery": [
+    "gallery/d01.webp",
+    "gallery/d02.webp",
+    "gallery/d03.webp"
+  ],
+  "url": "https://olive-events-and-decorations-mannar.vercel.app"
+}
